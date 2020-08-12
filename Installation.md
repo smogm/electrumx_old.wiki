@@ -24,8 +24,7 @@ git clone https://github.com/bitgreen/electrumx
 python3.7 -m venv venv
 . venv/bin/activate
 cd electrumx
-pip install -r requirements.txt
-git checkout altcoin
+pip install .[fast]
 openssl req -newkey rsa:4096 -x509 -sha256 -days 3650 -nodes -out my-bitg-node.crt -keyout my-bitg-node.key
 mkdir dbdir
 ```
